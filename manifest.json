@@ -1,1 +1,1 @@
-{"name":"LISTA DE COMPRAS – LOJA PLIE","short_name":"LOJA PLIE","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f1fa","theme_color":"#5534a5","description":"Lista de compras da Loja Plie","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name":"LOJA PLIE","short_name":"LOJA PLIE","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f1fa","theme_color":"#5534a5","description":"LOJA PLIE","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
